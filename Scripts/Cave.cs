@@ -11,11 +11,6 @@ public partial class Cave : Node2D
         _area2D.BodyExited += OnBodyExited;
 	}
 
-
-    public override void _Process(double delta)
-    {
-    }
-
     // PRIVATE METHODS˝˝
     private void OnBodyEnterred(Node2D body)
 	{
