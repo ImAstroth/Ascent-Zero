@@ -3,13 +3,13 @@ using System;
 
 public partial class Cave : Node2D
 {
-    [Export] private Area2D _area2D;
+	[Export] private Area2D _area2D;
 
-    private bool _playerInRange = false;
+	private bool _playerInRange = false;
 
 	public override void _Ready()
 	{
-		_area2D.BodyEnterred += OnBodyEnterred;
+		_area2D.BodyEntered += OnBodyEnterred;
 		_area2D.BodyExited += OnBodyExited;
 	}
 
