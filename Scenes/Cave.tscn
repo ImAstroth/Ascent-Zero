@@ -6,8 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lukxu"]
 size = Vector2(592, 736)
 
-[node name="Cave" type="Node2D" unique_id=1298432013]
+[node name="Cave" type="Node2D" unique_id=1298432013 node_paths=PackedStringArray("_area2D")]
 script = ExtResource("1_qwv7y")
+_area2D = NodePath("Area2D")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1072762417]
 z_index = 2
