@@ -11,7 +11,7 @@ public partial class Cave : Node2D
         _area2D.BodyExited += OnBodyExited;
 	}
 
-    // PRIVATE METHODS˝˝
+    // PRIVATE METHODS
     private void OnBodyEnterred(Node2D body)
 	{
 		if (body is CharacterBody2D)
