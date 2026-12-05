@@ -6,7 +6,9 @@ public partial class Cave : Node2D
     [Export] private Area2D _area2D;
 
 	public override void _Ready()
-	{
+    {
+        _area2D.BodyEnterred += OnBodyEnterred;
+        _area2D.BodyExited += OnBodyExited;
 	}
 
 
