@@ -18,7 +18,8 @@ public partial class Cave : Node2D
 	{
 		if (body is CharacterBody2D)
 		{
-			_playerInRange = true;
+      GD.Print("PLAYER Entered");
+			_playerInRange = true
 		}
 	}
 
@@ -26,6 +27,7 @@ public partial class Cave : Node2D
 	{
 		if (body is CharacterBody2D)
 		{
+      GD.Print("PLAYER Entered");
 			_playerInRange = false;
 		}
 	}
